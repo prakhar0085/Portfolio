@@ -96,7 +96,7 @@ export function Resume() {
               <h3 className="mt-5 font-display text-base font-semibold">Full resume</h3>
               <p className="mt-1 font-mono text-xs text-tertiary">PDF · 2 pages · Updated Jul 2025</p>
               <MagneticButton
-                href="https://drive.google.com/file/d/1mLL7UUazYPE2KeUnxZMqvlzk75Sh1FqY/view?usp=sharing"
+                href="https://drive.google.com/file/d/1DaHFHqR1jsJ4YSt61qh0jf9LzDVbDNwa/view?usp=sharing"
                 as="a"
                 target="_blank"
                 rel="noreferrer"

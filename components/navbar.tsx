@@ -60,7 +60,7 @@ export function Navbar() {
       >
         <nav
           className={cn(
-            'flex w-full max-w-[60rem] items-center justify-between gap-2 rounded-full px-2.5 py-1 transition-all duration-300',
+            'flex w-full max-w-[60rem] items-center justify-between gap-2 rounded-xl px-2.5 py-1 transition-all duration-300',
             scrolled ? 'hairline bg-background/70 backdrop-blur-xl' : 'border border-transparent',
           )}
         >
@@ -95,7 +95,7 @@ export function Navbar() {
             </div>
             <ThemeToggle />
             <a
-              href="https://drive.google.com/file/d/1mLL7UUazYPE2KeUnxZMqvlzk75Sh1FqY/view?usp=sharing"
+              href="https://drive.google.com/file/d/1DaHFHqR1jsJ4YSt61qh0jf9LzDVbDNwa/view?usp=sharing"
               target="_blank"
               rel="noreferrer"
               className="hidden sm:inline-flex items-center rounded-md hairline px-2.5 py-1 text-[11px] font-medium text-secondary hover:text-foreground hover:bg-foreground/[0.04] transition-colors"

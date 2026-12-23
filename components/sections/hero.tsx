@@ -40,17 +40,17 @@ function HeroWord({ i, children }: { i: number; children: React.ReactNode }) {
 
 export function Hero() {
   return (
-    <section id="home" className="relative min-h-screen w-full overflow-hidden pt-28 pb-16 sm:pt-36 flex flex-col justify-between">
+    <section id="home" className="relative min-h-[100svh] w-full overflow-hidden pt-20 [@media(max-height:640px)]:pt-[68px] flex flex-col">
       
       {/* Ambient background decoration mesh/grid */}
       <div className="absolute inset-0 -z-10 grid-bg opacity-[0.25]" />
       <div className="absolute top-[10%] right-[5%] -z-10 h-[500px] w-[500px] rounded-full bg-[radial-gradient(circle_at_center,var(--accent)_0%,transparent_70%)] opacity-[0.08] blur-3xl pointer-events-none" />
 
-      <div className="mx-auto max-w-5xl px-6 w-full flex-1 flex flex-col justify-center">
+      <div className="mx-auto my-auto max-w-5xl px-6 w-full">
         <div className="grid md:grid-cols-12 gap-12 md:gap-8 items-center w-full">
           
           {/* Left Column (Content) */}
-          <div className="md:col-span-12 flex flex-col items-center text-center space-y-6">
+          <div className="md:col-span-12 flex flex-col items-center text-center space-y-4 sm:space-y-5 [@media(max-height:640px)]:!space-y-3">
             
             {/* Availability Badge */}
             <motion.div
@@ -115,7 +115,7 @@ export function Hero() {
                 View My Work
               </MagneticButton>
               <MagneticButton
-                href="https://drive.google.com/file/d/1mLL7UUazYPE2KeUnxZMqvlzk75Sh1FqY/view?usp=sharing"
+                href="https://drive.google.com/file/d/1DaHFHqR1jsJ4YSt61qh0jf9LzDVbDNwa/view?usp=sharing"
                 as="a"
                 target="_blank"
                 rel="noreferrer"
@@ -183,7 +183,7 @@ export function Hero() {
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.6 }}
-        className="mt-20 w-full text-center space-y-6 shrink-0 z-10"
+        className="pb-3 pt-[clamp(3.75rem,calc(5svh+2.25rem),6.25rem)] [@media(max-height:640px)]:pt-7 w-full text-center space-y-4 shrink-0 z-10"
       >
         <div className="flex flex-col items-center mx-auto max-w-5xl px-6">
           <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-accent font-bold select-none">
@@ -193,7 +193,7 @@ export function Hero() {
         </div>
 
         {/* Brand-styled infinite marquee - Edge-to-Edge Full Viewport Width */}
-        <div className="w-full py-6 overflow-hidden relative border-y border-border/30 bg-foreground/[0.01] backdrop-blur-md [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)]">
+        <div className="w-full py-4 overflow-hidden relative border-y border-border/30 bg-foreground/[0.01] backdrop-blur-md [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)]">
           <div className="flex w-max gap-10 animate-[heroMarquee_35s_linear_infinite] hover:[animation-play-state:paused] cursor-pointer">
             {[...HERO_TECH, ...HERO_TECH, ...HERO_TECH, ...HERO_TECH].map((tech, i) => {
               const Icon = tech.icon;
