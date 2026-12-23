@@ -1,7 +1,6 @@
 'use client';
 
 import { Navbar } from '@/components/navbar';
-import { Loader } from '@/components/loader';
 import { SmoothScroll } from '@/components/smooth-scroll';
 import { GridBackground, ScrollProgress } from '@/components/background';
 import { Hero } from '@/components/sections/hero';
@@ -16,7 +15,6 @@ import { Footer } from '@/components/sections/footer';
 export default function Home() {
   return (
     <SmoothScroll>
-      <Loader />
       <ScrollProgress />
       <GridBackground />
       <Navbar />

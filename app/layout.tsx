@@ -1,23 +1,26 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import { Inter, JetBrains_Mono, Playfair_Display } from 'next/font/google';
+import localFont from 'next/font/local';
 import { ThemeProvider } from '@/components/theme-provider';
 
-const inter = Inter({
-  subsets: ['latin'],
+const inter = localFont({
+  src: './fonts/inter.woff2',
+  weight: '100 900',
   variable: '--font-inter',
   display: 'swap',
 });
-const mono = JetBrains_Mono({
-  subsets: ['latin'],
+const mono = localFont({
+  src: './fonts/jetbrains-mono.woff2',
+  weight: '100 800',
   variable: '--font-mono',
   display: 'swap',
 });
-const display = Playfair_Display({
-  subsets: ['latin'],
+const display = localFont({
+  src: './fonts/playfair-display.woff2',
+  weight: '400 900',
   variable: '--font-display',
   display: 'swap',
-  weight: ['400', '500', '600', '700', '800', '900'],
+  adjustFontFallback: 'Times New Roman',
 });
 
 const SITE_URL = 'https://prakhar-tiwari.dev';
